@@ -1,0 +1,20 @@
+[
+  {"id": 1, "layer": "ai", "toolDecision": "skip", "goldLabel": "skip", "title": "示例 #01 · 同行营销（合成样本）", "note": "正文带卖点与机构名"},
+  {"id": 2, "layer": "ai", "toolDecision": "skip", "goldLabel": "skip", "title": "示例 #02 · 同行营销（合成样本）", "note": "榜单测评口吻"},
+  {"id": 3, "layer": "ai", "toolDecision": "skip", "goldLabel": "skip", "title": "示例 #03 · 同行营销（合成样本）", "note": "科普引流"},
+  {"id": 4, "layer": "ai", "toolDecision": "skip", "goldLabel": "keep", "title": "示例 #04 · 真实求助（合成样本）", "note": "认错人：是真实客户被误判"},
+  {"id": 5, "layer": "ai", "toolDecision": "pass", "goldLabel": "skip", "title": "示例 #05 · 同行营销（合成样本）", "note": "漏放：软文口吻未识别"},
+  {"id": 6, "layer": "ai", "toolDecision": "pass", "goldLabel": "keep", "title": "示例 #06 · 真实求助（合成样本）", "note": "体况咨询"},
+  {"id": 7, "layer": "ai", "toolDecision": "pass", "goldLabel": "keep", "title": "示例 #07 · 真实求助（合成样本）", "note": "方案对比"},
+  {"id": 8, "layer": "ai", "toolDecision": "pass", "goldLabel": "keep", "title": "示例 #08 · 真实求助（合成样本）", "note": "价格疑问"},
+  {"id": 9, "layer": "ai", "toolDecision": "pass", "goldLabel": "pending", "title": "示例 #09 · 信息不足（合成样本）", "note": "仅凭正文无法判断，需看主页"},
+  {"id": 10, "layer": "ai", "toolDecision": "skip", "goldLabel": "pending", "title": "示例 #10 · 信息不足（合成样本）", "note": "疑似懂行但无法定论"},
+  {"id": 11, "layer": "rule", "toolDecision": "skip", "goldLabel": "skip", "ruleKind": "peer", "title": "示例 #11 · 同行营销（合成样本）", "note": "地域/匹配词规则跳过"},
+  {"id": 12, "layer": "rule", "toolDecision": "skip", "goldLabel": "skip", "ruleKind": "peer", "title": "示例 #12 · 同行营销（合成样本）", "note": "地域/匹配词规则跳过"},
+  {"id": 13, "layer": "rule", "toolDecision": "skip", "goldLabel": "skip", "ruleKind": "peer", "title": "示例 #13 · 同行营销（合成样本）", "note": "地域/匹配词规则跳过"},
+  {"id": 14, "layer": "rule", "toolDecision": "skip", "goldLabel": "skip", "ruleKind": "peer", "title": "示例 #14 · 同行营销（合成样本）", "note": "地域/匹配词规则跳过"},
+  {"id": 15, "layer": "rule", "toolDecision": "skip", "goldLabel": "keep", "ruleKind": "real", "title": "示例 #15 · 真实求助（合成样本）", "note": "被规则层直接丢掉的真客户"},
+  {"id": 16, "layer": "rule", "toolDecision": "skip", "goldLabel": "keep", "ruleKind": "real", "title": "示例 #16 · 真实求助（合成样本）", "note": "被规则层直接丢掉的真客户"},
+  {"id": 17, "layer": "no-info", "toolDecision": "skip", "goldLabel": null, "title": "示例 #17 · 仅存理由（合成样本）"},
+  {"id": 18, "layer": "no-info", "toolDecision": "skip", "goldLabel": null, "title": "示例 #18 · 仅存理由（合成样本）"}
+]
